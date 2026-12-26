@@ -11,6 +11,7 @@ import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
+import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import java.io.File
@@ -21,11 +22,17 @@ class OcrProcessorTest {
 
     private val context = InstrumentationRegistry.getInstrumentation().targetContext
 
+    @Before
+    fun useLocalEngine() {
+        OcrSettings(context).engine = OcrEngine.LOCAL
+    }
+
     @Test
     fun recognizesTextRepeatedly() = runBlocking {
         repeat(3) {
             val text = OcrProcessor.recognize(context, bill())
-            assertTrue(text, "128.50" in text && "支付成功" in text)
+            // 行分隔符与百度 OCR 一致，规则匹配才不受引擎影响
+            assertEquals("支付成功\n128.50", text)
         }
     }
 

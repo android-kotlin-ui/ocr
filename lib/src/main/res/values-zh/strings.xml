@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ankio_ocr_section_engine">识别引擎</string>
+    <string name="ankio_ocr_engine_local">本地识别</string>
+    <string name="ankio_ocr_engine_local_summary">不需要网络，图片不会离开手机</string>
+    <string name="ankio_ocr_engine_baidu">百度 OCR</string>
+    <string name="ankio_ocr_engine_baidu_summary">需要网络，图片会上传到百度</string>
+    <string name="ankio_ocr_selected">已选择</string>
+
+    <string name="ankio_ocr_section_baidu">百度 OCR 密钥</string>
+    <string name="ankio_ocr_baidu_guide_title">怎么获取密钥</string>
+    <string name="ankio_ocr_baidu_guide">登录百度智能云控制台，开通「通用文字识别（标准版）」并创建应用，再把应用的 API Key 和 Secret Key 填到上面。超出免费额度后由百度收费。</string>
+    <string name="ankio_ocr_baidu_open_console">打开百度控制台</string>
+    <string name="ankio_ocr_baidu_test">测试密钥</string>
+    <string name="ankio_ocr_baidu_testing">测试中…</string>
+    <string name="ankio_ocr_baidu_test_note">每次测试会用掉一次识别额度。</string>
+    <string name="ankio_ocr_baidu_test_ok">百度 OCR 可以使用</string>
+    <string name="ankio_ocr_open_url_failed">打不开网页：%1$s</string>
+
+    <string name="ankio_ocr_error_not_configured">还没有填写百度 OCR 的 API Key 和 Secret Key</string>
+    <string name="ankio_ocr_error_credentials">百度 OCR 的 API Key 或 Secret Key 不正确</string>
+    <string name="ankio_ocr_error_permission">百度应用没有开通「通用文字识别（标准版）」</string>
+    <string name="ankio_ocr_error_quota">百度 OCR 的额度已用完</string>
+    <string name="ankio_ocr_error_busy">百度 OCR 请求太频繁，请稍后再试</string>
+    <string name="ankio_ocr_error_network">连接不上百度 OCR，请检查网络</string>
+    <string name="ankio_ocr_error_other">百度 OCR 出错：%1$s</string>
+</resources>

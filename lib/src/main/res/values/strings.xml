@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ankio_ocr_section_engine">Recognition engine</string>
+    <string name="ankio_ocr_engine_local">On-device</string>
+    <string name="ankio_ocr_engine_local_summary">Works offline. Images never leave the phone.</string>
+    <string name="ankio_ocr_engine_baidu">Baidu OCR</string>
+    <string name="ankio_ocr_engine_baidu_summary">Needs network. Images are uploaded to Baidu.</string>
+    <string name="ankio_ocr_selected">Selected</string>
+
+    <string name="ankio_ocr_section_baidu">Baidu OCR keys</string>
+    <string name="ankio_ocr_baidu_guide_title">Get your keys</string>
+    <string name="ankio_ocr_baidu_guide">Sign in to the Baidu AI Cloud console, enable General Text Recognition (Standard), create an app, then paste its API Key and Secret Key above. Usage beyond the free quota is billed by Baidu.</string>
+    <string name="ankio_ocr_baidu_open_console">Open Baidu console</string>
+    <string name="ankio_ocr_baidu_test">Test keys</string>
+    <string name="ankio_ocr_baidu_testing">Testing…</string>
+    <string name="ankio_ocr_baidu_test_note">Each test uses one recognition from your quota.</string>
+    <string name="ankio_ocr_baidu_test_ok">Baidu OCR is working</string>
+    <string name="ankio_ocr_open_url_failed">Cannot open %1$s</string>
+
+    <string name="ankio_ocr_error_not_configured">Enter the Baidu OCR API Key and Secret Key first</string>
+    <string name="ankio_ocr_error_credentials">The Baidu OCR API Key or Secret Key is wrong</string>
+    <string name="ankio_ocr_error_permission">This Baidu app has not enabled General Text Recognition (Standard)</string>
+    <string name="ankio_ocr_error_quota">Baidu OCR quota used up</string>
+    <string name="ankio_ocr_error_busy">Too many Baidu OCR requests. Try again later.</string>
+    <string name="ankio_ocr_error_network">Cannot reach Baidu OCR. Check your network.</string>
+    <string name="ankio_ocr_error_other">Baidu OCR error: %1$s</string>
+</resources>
